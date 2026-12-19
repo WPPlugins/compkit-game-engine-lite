@@ -1,0 +1,165 @@
+/* Instant Reveal settings: Style tab. */
+.ir-style-cards {
+	display:flex;
+	gap:12px;
+	flex-wrap:wrap;
+	padding:4px 0 8px;
+}
+
+.ir-style-card {
+	position:relative;
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	gap:8px;
+	padding:18px 22px;
+	border:2px solid #e5e7eb;
+	border-radius:14px;
+	background:#fff;
+	cursor:pointer;
+	transition:border-color .15s,box-shadow .15s,background .15s;
+	min-width:110px;
+	text-align:center;
+	user-select:none;
+}
+
+.ir-style-card:hover {
+	border-color:var(--game-accent,#38d4c0);
+	background:#f0fdf4;
+}
+
+.ir-style-card--active {
+	border-color:var(--game-accent,#38d4c0)!important;
+	background:#f0fdfa!important;
+	box-shadow:0 0 0 3px rgba(56,212,192,.18)!important;
+}
+
+.ir-style-card-label {
+	font-size:13px;
+	font-weight:700;
+	color:#374151;
+}
+
+.ir-style-card-desc {
+	font-size:11px;
+	color:#9ca3af;
+	line-height:1.4;
+}
+
+/* ── Mini game element icons ── */
+.ir-mini-icon {
+	display:block;
+	position:relative;
+	width:48px;
+	height:56px;
+	flex-shrink:0;
+}
+
+/* Gift box */
+.ir-mini-giftbox .ir-mini-bow {
+	display:block;
+	position:absolute;
+	width:12px;
+	height:12px;
+	border-radius:50%;
+	background:#fff;
+	border:2px solid var(--eiwr-primary,#A3EA41);
+	top:0;
+	left:50%;
+	transform:translateX(-50%);
+	z-index:3;
+}
+
+.ir-mini-giftbox .ir-mini-lid {
+	display:block;
+	position:absolute;
+	top:10px;
+	left:50%;
+	transform:translateX(-50%);
+	width:44px;
+	height:14px;
+	background:var(--eiwr-primary,#A3EA41);
+	border-radius:4px 4px 0 0;
+	z-index:2;
+}
+
+.ir-mini-giftbox .ir-mini-body {
+	display:block;
+	position:absolute;
+	bottom:0;
+	left:50%;
+	transform:translateX(-50%);
+	width:40px;
+	height:30px;
+	background:var(--eiwr-body,#B9EE6C);
+	border-radius:0 0 5px 5px;
+}
+
+/* Envelope */
+.ir-mini-env-body {
+	display:block;
+	position:absolute;
+	bottom:0;
+	left:0;
+	right:0;
+	height:42px;
+	background:var(--eiwr-body,#B9EE6C);
+	border-radius:4px;
+	overflow:hidden;
+}
+
+.ir-mini-env-flap {
+	display:block;
+	position:absolute;
+	top:0;
+	left:0;
+	right:0;
+	height:26px;
+	background:var(--eiwr-primary,#A3EA41);
+	clip-path:polygon(0 0,50% 72%,100% 0);
+}
+
+.ir-mini-env-letter {
+	display:block;
+	position:absolute;
+	bottom:6px;
+	left:50%;
+	transform:translateX(-50%);
+	width:26px;
+	height:18px;
+	background:#fff;
+	border-radius:2px;
+	opacity:.9;
+}
+
+/* Flip card */
+.ir-mini-card {
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	position:absolute;
+	top:4px;
+	left:50%;
+	transform:translateX(-50%);
+	width:34px;
+	height:48px;
+	background:var(--eiwr-primary,#A3EA41);
+	border-radius:6px;
+	box-shadow:0 3px 8px rgba(0,0,0,.18);
+}
+
+.ir-mini-card-pat {
+	position:absolute;
+	inset:4px;
+	border:2px solid rgba(255,255,255,.45);
+	border-radius:3px;
+}
+
+.ir-mini-card-q {
+	font-size:20px;
+	font-weight:900;
+	color:#fff;
+	position:relative;
+	z-index:1;
+	line-height:1;
+}

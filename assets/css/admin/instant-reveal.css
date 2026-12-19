@@ -1,0 +1,699 @@
+/* Instant Reveal settings screen. */
+.ck-game-admin * {
+	box-sizing:border-box;
+}
+
+.ck-page-container {
+	max-width:1440px;
+	margin:0 auto;
+}
+
+.ck-game-page-header {
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	padding:24px 0 18px;
+	border-bottom:1px solid #e5e7eb;
+}
+
+.ck-game-header-logo {
+	height:40px;
+	width:auto;
+	display:block;
+}
+
+.ck-back-link {
+	font-size:12px;
+	font-weight:700;
+	color:#38d4c0;
+	text-decoration:none;
+	padding:7px 14px;
+	border:1.5px solid rgba(56,212,192,.25);
+	border-radius:6px;
+	background:rgba(56,212,192,.06);
+	transition:background .15s,border-color .15s;
+}
+
+.ck-back-link:hover {
+	background:rgba(56,212,192,.12);
+	border-color:rgba(56,212,192,.5);
+}
+
+.ir-page-title {
+	display:flex;
+	align-items:center;
+	gap:18px;
+	padding:14px 0 12px;
+	border-bottom:1px solid #e5e7eb;
+	margin-bottom:16px;
+}
+
+.ir-page-title-body {
+	flex:1;
+}
+
+.ir-page-title h1 {
+	font-size:15px;
+	font-weight:600;
+	color:#1d2327;
+	margin:0 0 4px;
+	padding:0;
+	font-family:inherit;
+	line-height:1.3;
+}
+
+.ir-page-title p {
+	font-size:12px;
+	color:#6b7280;
+	margin:0;
+	line-height:1.5;
+}
+
+.ir-page-title p code {
+	background:#f3f4f6;
+	color:#374151;
+	padding:1px 5px;
+	border-radius:3px;
+	font-size:11px;
+	font-family:monospace;
+}
+
+.ir-game-admin h2 {
+	display:flex!important;
+	align-items:center;
+	gap:14px;
+	font-size:11px!important;
+	font-weight:700!important;
+	text-transform:uppercase!important;
+	letter-spacing:1.2px!important;
+	color:#9ca3af!important;
+	margin:32px 0 6px!important;
+	padding:0!important;
+	border:none!important;
+	background:none!important;
+	text-shadow:none!important;
+}
+
+.ir-game-admin h2::after {
+	content:'';
+	flex:1;
+	height:1px;
+	background:#e5e7eb;
+}
+
+.ck-settings-grid {
+	border:1.5px solid #e5e7eb;
+	border-radius:12px;
+	overflow:hidden;
+	background:#fff;
+}
+
+.ck-setting-row {
+	display:grid;
+	grid-template-columns:220px 1fr;
+	align-items:center;
+	padding:20px 0 20px 24px;
+	border-bottom:1px solid #f3f4f6;
+}
+
+.ck-setting-row:last-child {
+	border-bottom:none;
+}
+
+.ck-setting-row:hover {
+	background:#fafafa;
+}
+
+.ck-setting-label {
+	padding-right:20px;
+	align-self:start;
+	padding-top:8px;
+}
+
+.ck-setting-name {
+	display:block;
+	font-size:13px;
+	font-weight:600;
+	color:#374151;
+}
+
+.ck-setting-desc {
+	display:block;
+	font-size:12px;
+	color:#9ca3af;
+	margin-top:3px;
+	line-height:1.45;
+}
+
+.ck-setting-control {
+	display:flex;
+	align-items:center;
+	min-height:44px;
+	flex-wrap:wrap;
+	gap:12px;
+	padding-right:20px;
+}
+
+.ck-text-input {
+	height:36px;
+	padding:0 12px;
+	border:1.5px solid #e5e7eb;
+	border-radius:8px;
+	font-size:13px;
+	color:#374151;
+	background:#fff;
+	transition:border-color .15s;
+	outline:none;
+	width:100%;
+}
+
+.ck-text-input:focus {
+	border-color:#38d4c0;
+	box-shadow:0 0 0 3px rgba(56,212,192,.12);
+}
+
+.ck-color-field {
+	display:flex;
+	align-items:center;
+	gap:10px;
+}
+
+.ck-color-input {
+	-webkit-appearance:none;
+	appearance:none;
+	width:44px;
+	height:44px;
+	border:2px solid #e5e7eb;
+	border-radius:10px;
+	cursor:pointer;
+	padding:3px;
+	background:none;
+	transition:border-color .15s;
+}
+
+.ck-color-input::-webkit-color-swatch-wrapper {
+	padding:0;
+}
+
+.ck-color-input::-webkit-color-swatch {
+	border:none;
+	border-radius:6px;
+}
+
+.ck-color-input:hover {
+	border-color:#9ca3af;
+}
+
+.ck-color-hex {
+	font-size:11px;
+	font-family:'SFMono-Regular',Consolas,monospace;
+	color:#374151;
+	background:#f9fafb;
+	border:1.5px solid #e5e7eb;
+	padding:3px 8px;
+	border-radius:6px;
+	letter-spacing:.5px;
+	min-width:76px;
+}
+
+.ir-tab-row-wrap {
+	display:flex;
+	align-items:flex-start;
+	gap:12px;
+	margin-bottom:4px;
+}
+
+.ir-tab-navs {
+	flex:1;
+	min-width:0;
+}
+
+.ir-game-admin .fbp-tab-nav {
+	display:flex;
+	flex-wrap:wrap;
+	gap:4px;
+	margin-bottom:20px;
+}
+
+.ir-game-admin .fbp-tab-btn {
+	font-size:11px;
+	font-weight:600;
+	padding:5px 12px;
+	border-radius:6px;
+	border:1.5px solid #e5e7eb;
+	background:#f9fafb;
+	color:#6b7280;
+	cursor:pointer;
+	transition:all .15s;
+	white-space:nowrap;
+}
+
+.ir-game-admin .fbp-tab-btn:hover {
+	border-color:#38d4c0!important;
+	color:#38d4c0!important;
+	background:#f0fdfa!important;
+}
+
+.ir-game-admin .fbp-tab-btn.active {
+	background:#38d4c0!important;
+	border-color:#38d4c0!important;
+	color:#fff!important;
+}
+
+.ir-game-admin .fbp-tab-section {
+	display:none;
+}
+
+.ir-game-admin .fbp-tab-section.active {
+	display:block;
+}
+
+.ck-save-bar {
+	display:flex;
+	align-items:center;
+	justify-content:flex-end;
+	padding:24px 0;
+	margin-top:12px;
+	border-top:1px solid #e5e7eb;
+}
+
+.ck-btn-save {
+	height:42px;
+	padding:0 36px;
+	background:#38d4c0;
+	color:#fff;
+	border:none;
+	border-radius:10px;
+	font-size:14px;
+	font-weight:700;
+	cursor:pointer;
+	transition:opacity .15s,transform .1s;
+}
+
+.ck-btn-save:hover {
+	opacity:.88;
+}
+
+.ck-btn-save:active {
+	transform:scale(.98);
+}
+
+.ck-btn-reset {
+	height:42px;
+	padding:0 20px;
+	background:#f3f4f6;
+	color:#374151;
+	border:1.5px solid #e5e7eb;
+	border-radius:10px;
+	font-size:14px;
+	font-weight:600;
+	cursor:pointer;
+	margin-right:10px;
+	transition:background .15s,border-color .15s;
+}
+
+.ck-btn-reset:hover {
+	background:#fee2e2;
+	border-color:#fca5a5;
+	color:#b91c1c;
+}
+
+.ck-page-body {
+	display:flex;
+	align-items:flex-start;
+	gap:28px;
+}
+
+.ck-settings-col {
+	flex:1;
+	min-width:0;
+}
+
+.ck-preview-col {
+	width:340px;
+	flex-shrink:0;
+	position:sticky;
+	top:calc(var(--wp-admin--admin-bar--height,32px) + 8px);
+	align-self:start;
+}
+
+@media(max-width:1100px) {
+	.ck-page-body {
+		flex-direction:column;
+	}
+
+	.ck-preview-col {
+		width:100%;
+		position:static;
+	}
+}
+
+.ck-preview-panel {
+	border:1.5px solid #e5e7eb;
+	border-radius:14px;
+	background:#fff;
+	overflow:clip;
+	box-shadow:0 4px 24px rgba(0,0,0,.07);
+}
+
+.ck-preview-panel-hd {
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	padding:14px 18px;
+	border-bottom:1px solid #f0f2f5;
+	background:#fafafa;
+}
+
+.ck-preview-panel-title {
+	font-size:13px;
+	font-weight:700;
+	color:#374151;
+}
+
+.ck-preview-panel-body {
+	padding:6px 14px 12px;
+}
+
+.ck-preview-panel-ft {
+	padding:10px 18px;
+	border-top:1px solid #f0f2f5;
+	background:#fafafa;
+	font-size:11px;
+	color:#9ca3af;
+	text-align:center;
+}
+
+/* Admin preview overrides — scope real frontend styles to the preview panel */
+.eiwr-admin-preview {
+	margin:0 !important;
+}
+
+.eiwr-admin-preview .ticket-wrap {
+	margin-bottom:16px;
+}
+
+.eiwr-admin-preview .ticket-title {
+	font-size:13px;
+	margin-bottom:8px;
+}
+
+.eiwr-admin-preview .ticket-list {
+	gap:8px;
+	padding:2px 10px;
+}
+
+/* padding for punch-hole circles */
+.eiwr-admin-preview .ticket-badge {
+	font-size:13px;
+	padding:7px 14px;
+	min-width:36px;
+}
+
+.eiwr-admin-preview .gift-reveal-container {
+	margin:56px 0 10px;
+	justify-content:center;
+}
+
+/* room for the lid and bow, which sit 48px above the box */
+.eiwr-admin-preview .eiwr-instruction {
+	font-size:12px;
+	margin-top:8px;
+}
+
+.eiwr-admin-preview .instant-win-title {
+	font-size:14px;
+	margin-bottom:10px;
+}
+
+.eiwr-admin-preview .instant-win-table {
+	max-width:100%;
+}
+
+.eiwr-admin-preview .instant-win-table th,.eiwr-admin-preview .instant-win-table td {
+	padding:10px 14px;
+	font-size:13px;
+}
+
+/* Desktop preview button */
+.ck-preview-desktop-btn {
+	height:30px;
+	padding:0 12px;
+	background:#f3f4f6;
+	border:1.5px solid #e5e7eb;
+	border-radius:8px;
+	font-size:12px;
+	font-weight:600;
+	color:#374151;
+	cursor:pointer;
+	user-select:none;
+}
+
+.ck-preview-desktop-btn:hover {
+	background:#e5e7eb;
+}
+
+.ck-preview-desktop-btn--active {
+	background:#1e40af!important;
+	border-color:#1e40af!important;
+	color:#fff!important;
+}
+
+/* Fake order page — hidden by default, revealed in desktop mode */
+.ir-fo-site-bar {
+	display:none;
+	align-items:center;
+	justify-content:space-between;
+	padding:10px 20px;
+	background:#1a1a2e;
+	color:#fff;
+}
+
+.ir-fo-site-name {
+	font-size:14px;
+	font-weight:700;
+	letter-spacing:.5px;
+}
+
+.ir-fo-site-nav {
+	display:none;
+	font-size:11px;
+	opacity:.65;
+}
+
+.ir-fo-page-hd {
+	display:none;
+}
+
+.ir-fo-order-info {
+	display:none;
+}
+
+.ir-fo-page-content {
+	padding:0;
+}
+
+/* Desktop overlay */
+.ck-preview-desktop-mode {
+	position:fixed!important;
+	top:32px!important;
+	right:0!important;
+	width:680px!important;
+	height:calc(100vh - 32px)!important;
+	z-index:99999!important;
+	border-radius:0!important;
+	overflow:hidden!important;
+	display:flex!important;
+	flex-direction:column!important;
+	box-shadow:0 0 0 9999px rgba(0,0,0,.55)!important;
+}
+
+.ck-preview-desktop-mode .ck-preview-panel-hd {
+	flex-shrink:0;
+}
+
+.ck-preview-desktop-mode .ck-preview-panel-body {
+	flex:1!important;
+	min-height:0!important;
+	overflow-y:auto!important;
+	padding:0!important;
+	background:#f0f0f0!important;
+}
+
+.ck-preview-desktop-mode .ck-preview-panel-ft {
+	flex-shrink:0;
+}
+
+.ck-preview-desktop-mode .ir-fo-site-bar {
+	display:flex!important;
+	position:sticky;
+	top:0;
+	z-index:5;
+}
+
+.ck-preview-desktop-mode .ir-fo-site-nav {
+	display:inline!important;
+}
+
+.ck-preview-desktop-mode .ir-fo-page-content {
+	background:#fff;
+}
+
+.ck-preview-desktop-mode .ir-fo-page-hd {
+	display:block!important;
+	padding:22px 28px 0;
+}
+
+.ck-preview-desktop-mode .ir-fo-h1 {
+	font-size:22px!important;
+	font-weight:700!important;
+	margin:0 0 0!important;
+	color:#1a1a2e!important;
+	line-height:1.2!important;
+	padding:0!important;
+	border:none!important;
+	background:none!important;
+}
+
+.ck-preview-desktop-mode .ir-fo-order-info {
+	display:block!important;
+	padding:16px 28px 0;
+}
+
+.ck-preview-desktop-mode .ir-fo-notice {
+	background:#d1fae5;
+	border-left:4px solid #10b981;
+	padding:12px 16px;
+	border-radius:4px;
+	font-size:13px;
+	font-weight:600;
+	color:#065f46;
+	margin:0 0 18px;
+}
+
+.ck-preview-desktop-mode .ir-fo-overview {
+	display:flex;
+	list-style:none;
+	margin:0 0 20px;
+	padding:0;
+	border:1px solid #e5e7eb;
+	border-radius:6px;
+	overflow:hidden;
+}
+
+.ck-preview-desktop-mode .ir-fo-overview li {
+	flex:1;
+	padding:10px 10px;
+	border-right:1px solid #e5e7eb;
+	display:flex;
+	flex-direction:column;
+	gap:3px;
+}
+
+.ck-preview-desktop-mode .ir-fo-overview li:last-child {
+	border-right:none;
+}
+
+.ck-preview-desktop-mode .ir-fo-overview small {
+	font-size:9px;
+	color:#9ca3af;
+	text-transform:uppercase;
+	letter-spacing:.5px;
+	line-height:1.2;
+}
+
+.ck-preview-desktop-mode .ir-fo-overview strong {
+	font-size:12px;
+	color:#1f2937;
+	font-weight:700;
+	line-height:1.3;
+}
+
+.ck-preview-desktop-mode .ir-fo-h2 {
+	font-size:15px!important;
+	font-weight:700!important;
+	color:#111!important;
+	margin:0 0 12px!important;
+	padding:0!important;
+	border:none!important;
+	background:none!important;
+	text-transform:none!important;
+	letter-spacing:normal!important;
+	display:block!important;
+}
+
+.ck-preview-desktop-mode .ir-fo-h2::after {
+	display:none!important;
+}
+
+.ck-preview-desktop-mode .ir-fo-game-heading {
+	margin:22px 0 0!important;
+	padding-bottom:12px;
+	border-bottom:1px solid #e5e7eb;
+}
+
+.ck-preview-desktop-mode .ir-fo-details {
+	margin-bottom:0;
+}
+
+.ck-preview-desktop-mode .ir-fo-table {
+	width:100%;
+	border-collapse:collapse;
+	margin-bottom:20px;
+	font-size:13px;
+}
+
+.ck-preview-desktop-mode .ir-fo-table th,.ck-preview-desktop-mode .ir-fo-table td {
+	padding:10px 14px;
+	text-align:left;
+	border-bottom:1px solid #e5e7eb;
+}
+
+.ck-preview-desktop-mode .ir-fo-table thead th {
+	background:#f9fafb;
+	font-size:11px;
+	font-weight:700;
+	text-transform:uppercase;
+	letter-spacing:.5px;
+	color:#6b7280;
+}
+
+.ck-preview-desktop-mode .ir-fo-table tfoot th,.ck-preview-desktop-mode .ir-fo-table tfoot td {
+	background:#f9fafb;
+	font-size:12px;
+	color:#374151;
+}
+
+.ck-preview-desktop-mode #ir-prev-container {
+	padding:0 28px 32px;
+}
+
+/* Full-size game in desktop mode */
+.ck-preview-desktop-mode .eiwr-admin-preview .ticket-title {
+	font-size:18px!important;
+	margin-bottom:14px!important;
+}
+
+.ck-preview-desktop-mode .eiwr-admin-preview .ticket-badge {
+	font-size:16px!important;
+	padding:10px 24px!important;
+}
+
+.ck-preview-desktop-mode .eiwr-admin-preview .gift-reveal-container {
+	margin:60px 0 16px!important;
+}
+
+.ck-preview-desktop-mode .eiwr-admin-preview .eiwr-instruction {
+	font-size:14px!important;
+	margin-top:12px!important;
+}
+
+.ck-preview-desktop-mode .eiwr-admin-preview .instant-win-title {
+	font-size:20px!important;
+	margin-bottom:14px!important;
+}
+
+.ck-preview-desktop-mode .eiwr-admin-preview .instant-win-table th,.ck-preview-desktop-mode .eiwr-admin-preview .instant-win-table td {
+	padding:14px 20px!important;
+	font-size:14px!important;
+}

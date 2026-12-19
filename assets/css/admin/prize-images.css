@@ -1,0 +1,69 @@
+/* Prize images (CompKit) box on the product editor (WooCommerce Lottery by WPGenie). */
+#ckwpg-prize-images .ckwpg-head {
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	gap:12px;
+	margin:4px 0 10px;
+}
+
+#ckwpg-prize-images .ckwpg-head p {
+	margin:0;
+	color:#475569;
+}
+
+#ckwpg-prize-images .ckwpg-row {
+	display:flex;
+	align-items:center;
+	gap:14px;
+	padding:10px 0;
+	border-top:1px solid #e5e7eb;
+}
+
+#ckwpg-prize-images .ckwpg-thumb {
+	width:56px;
+	height:56px;
+	flex:0 0 56px;
+	border-radius:8px;
+	background:#f1f5f9 center/cover no-repeat;
+	border:1px solid #e5e7eb;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	color:#94a3b8;
+	font-size:20px;
+}
+
+#ckwpg-prize-images .ckwpg-name {
+	flex:1;
+	min-width:0;
+}
+
+#ckwpg-prize-images .ckwpg-name strong {
+	display:block;
+	color:#0f172a;
+}
+
+#ckwpg-prize-images .ckwpg-name span {
+	color:#475569;
+	font-size:12px;
+}
+
+#ckwpg-prize-images .ckwpg-missing span {
+	color:#b45309;
+}
+
+#ckwpg-prize-images .ckwpg-orphan {
+	background:#fffbeb;
+}
+
+#ckwpg-prize-images .ckwpg-empty {
+	padding:12px 0;
+	color:#475569;
+	border-top:1px solid #e5e7eb;
+}
+
+#ckwpg-prize-images.ckwpg-busy .ckwpg-rows {
+	opacity:.5;
+	pointer-events:none;
+}
